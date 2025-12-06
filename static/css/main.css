@@ -1,0 +1,16 @@
+img {
+    width: 165px;
+    height: auto;
+}
+body{
+    background-color: red;
+}
+#profile{
+    text-align: center;
+}
+#pic{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    margin: auto;
+}
